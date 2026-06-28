@@ -1,0 +1,325 @@
+{
+  "camp": "Гусари 2026",
+  "mentorPin": "гусари2026",
+  "generatedAt": "2026-06-27T20:33:41.890Z",
+  "days": [
+    {
+      "id": 1,
+      "country": "Італія",
+      "code": "it",
+      "trait": "життєрадісний",
+      "accent": "#E63946",
+      "accent2": "#2A9D8F",
+      "unlockDate": "2026-06-29",
+      "password": "італія",
+      "interactive": "wheel",
+      "wheelItems": [
+        {
+          "text": "Ти потрапив під зливу без парасолі.",
+          "image": "assets/day1-italia/media/doshch_nadvori.gif",
+          "caption": "It’s just a little rain — справжній чувак не боїться дощу"
+        },
+        {
+          "text": "Забув удома телефон на весь день.",
+          "image": "assets/day1-italia/media/zabuv_telefon.jpg",
+          "caption": "Коли усвідомив, що телефон лишився вдома"
+        },
+        {
+          "text": "Запізнився на маршрутку, і вона поїхала перед носом.",
+          "image": "assets/day1-italia/media/zapiznyvsya_na_avtobus.gif",
+          "caption": "Зачекайте!.. ну от, поїхала"
+        },
+        {
+          "text": "Вимкнули світло й інтернет на цілий вечір.",
+          "image": "assets/day1-italia/media/mama_zabrala_telefon.jpg",
+          "caption": "Коли забрали все, що тебе розважало"
+        },
+        {
+          "text": "Твоє морозиво розтануло, поки ти ніс його додому.",
+          "image": "assets/day1-italia/media/roztalo_morozyvo.gif",
+          "caption": "Воно ж щойно було таке гарне..."
+        },
+        {
+          "text": "На таборі пішов дощ і скасували вуличну гру.",
+          "image": null,
+          "caption": ""
+        },
+        {
+          "text": "Ти перечепився і впав прямо перед усіма.",
+          "image": "assets/day1-italia/media/vpav_na_lyudyah.gif",
+          "caption": "Я в порядку! Усе нормально!"
+        },
+        {
+          "text": "Комар усю ніч дзижчав над вухом, і ти не міг заснути.",
+          "image": "assets/day1-italia/media/komar_dzychyt.gif",
+          "caption": "3:00. Він знову прилетів"
+        },
+        {
+          "text": "На сніданок дали кашу, яку ти не любиш.",
+          "image": null,
+          "caption": ""
+        },
+        {
+          "text": "Загубив улюблену кепку десь у дорозі.",
+          "image": "assets/day1-italia/media/zabuv_kepku.gif",
+          "caption": "Десь там лишилась моя улюблена кепка"
+        },
+        {
+          "text": "Твоя команда програла в естафеті.",
+          "image": "assets/day1-italia/media/prohrav_hru.gif",
+          "caption": "GAME OVER. Ну все, поплакали й далі граємо"
+        },
+        {
+          "text": "Натер мозоль під час довгої прогулянки.",
+          "image": "assets/day1-italia/media/nater_mozol.gif",
+          "caption": "Кожен крок — це маленька пригода"
+        },
+        {
+          "text": "Зламався олівець саме на цікавому малюнку.",
+          "image": null,
+          "caption": ""
+        },
+        {
+          "text": "Тебе поставили в пару з тим, кого ти майже не знаєш.",
+          "image": "assets/day1-italia/media/neznayoma_lyudyna.gif",
+          "caption": "Привіт... ми тепер команда, так?"
+        },
+        {
+          "text": "Довго стоїш у черзі за обідом, а живіт уже бурчить.",
+          "image": "assets/day1-italia/media/chekaesh_obid.gif",
+          "caption": "Живіт: бурчить. Черга: не рухається"
+        },
+        {
+          "text": "Надворі така спека, що важко дихати й нічого не хочеться робити.",
+          "image": null,
+          "caption": "Сонце сьогодні старається на всі сто"
+        }
+      ],
+      "media": [
+        {
+          "src": "assets/day1-italia/media/doshch_nadvori.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/zabuv_telefon.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/zapiznyvsya_na_avtobus.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/mama_zabrala_telefon.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/roztalo_morozyvo.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/vpav_na_lyudyah.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/komar_dzychyt.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/zabuv_kepku.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/prohrav_hru.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/nater_mozol.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/neznayoma_lyudyna.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/chekaesh_obid.gif",
+          "caption": ""
+        },
+        {
+          "src": "assets/day1-italia/media/dodatkovyi_mem.gif",
+          "caption": ""
+        }
+      ],
+      "video": [],
+      "notes": "notes/day1.html"
+    },
+    {
+      "id": 2,
+      "country": "Мексика",
+      "code": "mx",
+      "trait": "дружній",
+      "accent": "#C75B39",
+      "accent2": "#1FA7A0",
+      "unlockDate": "2026-06-30",
+      "password": "мексика",
+      "interactive": "gallery",
+      "media": [
+        {
+          "src": "assets/day2-mexico/media/430222062_892450089549779_7515689453831665190_n.jpg",
+          "caption": "Володимир Луцик"
+        },
+        {
+          "src": "assets/day2-mexico/media/1729482801-1546-large.webp",
+          "caption": "Ектор Хіменес Браво"
+        },
+        {
+          "src": "assets/day2-mexico/media/a517710b-a01c-4555-bcca-db2712e5e1a0.jpg",
+          "caption": "Багатий чоловік"
+        },
+        {
+          "src": "assets/day2-mexico/media/ahmad-shalbaf-dd33rMOgZKc-unsplash.jpg",
+          "caption": "Пожежник"
+        },
+        {
+          "src": "assets/day2-mexico/media/confident-female-doctor-with-stethoscope-standing-with-smile-ready-provide-healthcare_466494-14657.avif",
+          "caption": "Лікарка"
+        },
+        {
+          "src": "assets/day2-mexico/media/farmer-farming-cattle-cows-green-field-ireland.webp",
+          "caption": "Фермер"
+        },
+        {
+          "src": "assets/day2-mexico/media/Inna-Sovsun-1024x682.jpg",
+          "caption": "Інна Совсун"
+        },
+        {
+          "src": "assets/day2-mexico/media/jrkflnbyrf.jpg",
+          "caption": "Роман Ігорович"
+        },
+        {
+          "src": "assets/day2-mexico/media/photo-1549476464-37392f717541.avif",
+          "caption": "Атлет"
+        },
+        {
+          "src": "assets/day2-mexico/media/sergij-prytula-1140x760.jpg",
+          "caption": "Сергій Притула"
+        },
+        {
+          "src": "assets/day2-mexico/media/simas-mo-gu9CesiPaEs-unsplash.jpg",
+          "caption": "Музикант"
+        },
+        {
+          "src": "assets/day2-mexico/media/teren_golovna.jpeg",
+          "caption": "Олександр Терен"
+        }
+      ],
+      "video": [],
+      "notes": "notes/day2.html",
+      "materialsUrl": "https://drive.google.com/drive/folders/16myw2oEygWLzdhT5mS4Pe7eKcdD2cFae"
+    },
+    {
+      "id": 3,
+      "country": "США",
+      "code": "us",
+      "trait": "щедрий",
+      "accent": "#2A4B8D",
+      "accent2": "#B22234",
+      "unlockDate": "2026-07-01",
+      "password": "сша",
+      "interactive": "gallery",
+      "media": [
+        {
+          "src": "assets/day3-usa/media/01_babusya_maria_skitsko_dron.png",
+          "caption": "Бабуся Марія Скіцко"
+        },
+        {
+          "src": "assets/day3-usa/media/02_shkolyar_lutsk_shahy.png",
+          "caption": "Школяр із Луцька (шахи)"
+        },
+        {
+          "src": "assets/day3-usa/media/03_shkolyar_lutsk_gra.png",
+          "caption": "Школяр із Луцька (гра)"
+        },
+        {
+          "src": "assets/day3-usa/media/04_volynyanka_yaroslava.png",
+          "caption": "Волинянка Ярослава"
+        },
+        {
+          "src": "assets/day3-usa/media/05_yaroslava_pakuvannya.png",
+          "caption": "Ярослава (пакування)"
+        }
+      ],
+      "video": [
+        {
+          "src": "https://www.youtube.com/watch?v=0SBFcSiIlTU",
+          "caption": ""
+        }
+      ],
+      "notes": "notes/day3.html",
+      "extraNotes": "notes/day3_istorii_donativ.html",
+      "materialsUrl": "https://drive.google.com/drive/folders/1lv9lZ-weh58pw6YbfrAzNIfE_-rxf1WG"
+    },
+    {
+      "id": 4,
+      "country": "Японія",
+      "code": "jp",
+      "trait": "працьовитий",
+      "accent": "#BC002D",
+      "accent2": "#3A3A3A",
+      "unlockDate": "2026-07-02",
+      "password": "японія",
+      "interactive": "cards",
+      "cards": [
+        {
+          "level": "easy",
+          "text": "Прибрати за собою посуд після обіду."
+        },
+        {
+          "level": "easy",
+          "text": "Застелити своє ліжко так, щоб ні складочки."
+        },
+        {
+          "level": "hard",
+          "text": "Допомогти прибрати спільну кімнату всім загоном."
+        },
+        {
+          "level": "hard",
+          "text": "Вивчити й розповісти золотий вірш напамʼять."
+        }
+      ],
+      "media": [],
+      "video": [],
+      "notes": "notes/day4.html"
+    },
+    {
+      "id": 5,
+      "country": "Україна",
+      "code": "ua",
+      "trait": "особливий",
+      "accent": "#0057B7",
+      "accent2": "#FFD500",
+      "unlockDate": "2026-07-03",
+      "password": "україна",
+      "interactive": "slideshow",
+      "media": [
+        {
+          "src": "assets/day5-ukraine/media/nick_vujicic.jpg",
+          "caption": "Нік Вуйчич"
+        },
+        {
+          "src": "assets/day5-ukraine/media/lyudske_oko_anatomiya.jpg",
+          "caption": "Анатомія людського ока"
+        },
+        {
+          "src": "assets/day5-ukraine/media/unikalnist_03.jpg",
+          "caption": ""
+        }
+      ],
+      "video": [],
+      "notes": "notes/day5.html"
+    }
+  ],
+  "allowEditing": false,
+  "notesDriveUrl": "https://drive.google.com/drive/folders/1eeAFFIYB87X334HqjtwWR_Zq7yWw6oxw",
+  "overviewNote": "notes/overview.html",
+  "startDate": "2026-06-29"
+}
